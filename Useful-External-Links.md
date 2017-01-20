@@ -2,6 +2,7 @@
 
 ## Geography
 * [UTM coordinates converter](http://www.synnatschke.de/geo-tools/coordinate-converter.php)
+* [GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
 * [Tageo.com](http://www.tageo.com/index.htm)
 
 ## Biology
@@ -29,5 +30,12 @@
 * [PBDB Data Service: Taxonomic names](https://paleobiodb.org/data1.1/taxa_doc.html)
 * [taxize tutorial](https://ropensci.org/tutorials/taxize_tutorial.html)
 * [DataONE](https://www.dataone.org/)
+* [DNA Bata Bank of Japan (DDBJ)](http://www.ddbj.nig.ac.jp/searches-e.html)
+* [Darwin Core](http://rs.tdwg.org/dwc/)
+  * <http://terms.tdwg.org/wiki/dwc:occurrenceID>
+* [GOMO - Gene Ontology for Motifs](http://web.mit.edu/meme_v4.9.0/doc/gomo.html)
+* [CisML](https://zlab.bu.edu/~phaverty/SupplementalData/CisML/)
 
-
+## Development
+* [iRODS](https://irods.org/)
+* [Import XML in InDesign](https://helpx.adobe.com/indesign/using/importing-xml.html)
