@@ -2,6 +2,15 @@
 
 * [Diff Checker](https://www.diffchecker.com/)
 
+## Content
+* [CSS Tricks](https://css-tricks.com/)
+  * [KeyboardEvent Value - Key Codes](https://css-tricks.com/snippets/javascript/javascript-keycodes/)
+* [FileFormat.Info](http://www.fileformat.info/)
+  * [NON-BREAKING HYPHEN](http://www.fileformat.info/info/unicode/char/2011/index.htm)
+* [Wingdings](http://mottie.github.io/Unicode/wingdings.html)
+* [Bacon Ipsum](https://baconipsum.com/)
+* [WordNet](https://wordnet.princeton.edu/)
+
 ## Publishing
 * [PMC](https://www.ncbi.nlm.nih.gov/pmc/)
   * [Journal Publishing Tag Set Tag Library version 3.0](http://dtd.nlm.nih.gov/publishing/tag-library/3.0/)
@@ -17,6 +26,9 @@
 * [UTM coordinates converter](http://www.synnatschke.de/geo-tools/coordinate-converter.php)
 * [GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
 * [Tageo.com](http://www.tageo.com/index.htm)
+* [CartoDB](https://carto.com/)
+  * [SQL API](https://carto.com/docs/carto-engine/sql-api)
+* [GeoHack sample](https://tools.wmflabs.org/geohack/geohack.php?pagename=La_Vega%2C_Dominican_Republic&params=19_13_12_N_70_31_48_W_type:city(235698)_region:DO)
 
 ## Biology
 * [GenBank](https://www.ncbi.nlm.nih.gov/genbank/)
