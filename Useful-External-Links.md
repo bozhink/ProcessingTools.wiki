@@ -1,11 +1,25 @@
 # Useful External Links
 
+* [Diff Checker](https://www.diffchecker.com/)
+
+## Publishing
+* [PMC](https://www.ncbi.nlm.nih.gov/pmc/)
+  * [Journal Publishing Tag Set Tag Library version 3.0](http://dtd.nlm.nih.gov/publishing/tag-library/3.0/)
+  * [PubMed Central Tagging Guidelines](https://www.ncbi.nlm.nih.gov/pmc/pmcdoc/tagging-guidelines/article/dobs.html#dob-arttype)
+  * [PMC XML Validator](https://www.ncbi.nlm.nih.gov/pmc/tools/xmlchecker/)
+  * [PMC Style Checker](https://www.ncbi.nlm.nih.gov/pmc/tools/stylechecker/)
+  * [PMC Journals](https://www.ncbi.nlm.nih.gov/pmc/journals/)
+* [Overleaf](https://www.overleaf.com/)
+* [CrossRef](http://www.crossref.org)
+  * [Simple Text Query Form](http://www.crossref.org/SimpleTextQuery/)
+
 ## Geography
 * [UTM coordinates converter](http://www.synnatschke.de/geo-tools/coordinate-converter.php)
 * [GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
 * [Tageo.com](http://www.tageo.com/index.htm)
 
 ## Biology
+* [GenBank](https://www.ncbi.nlm.nih.gov/genbank/)
 * [Global Names Resolver (GNR)](http://resolver.globalnames.org/)
   * [GNR API](http://resolver.globalnames.org/api)
 * [ZooBank](http://zoobank.org/)
