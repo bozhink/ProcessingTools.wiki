@@ -1,6 +1,4 @@
-# Tagger Documentation
-
-## Tagging Process
+# Tagging Process
 
 * Initial format [-i]
   * correct invalid punctuation in italics. Search with `<italic>(\s*\.|[^<>]*[”“&/,;-])|\.\s*</italic>|</italic>\.?\s*<italic>`
