@@ -38,6 +38,10 @@ http://www.indexfungorum.org/names/NamesRecord.asp?RecordID=550012
 
 <locality-coordinates latitude="" longitude="">$1</locality-coordinates>
 
+GenBank:
+(?<!href=")\b([A-Z]{1,3}_?\d{5,6}([\.-]\d+)*)\b(?!</ext-link>)
+<ext-link ext-link-type="gen" xlink:href="$1" xlink:type="simple">$1</ext-link>
+
 \b([A-Z]{1,2}_?\d{5,6}(\.\d+)?)
 <ext-link ext-link-type="gen" xlink:href="$1" xlink:type="simple">$1</ext-link>
 
