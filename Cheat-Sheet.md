@@ -35,7 +35,23 @@ CASENT http://data.antweb.org/specimen/CASENT0103295
 EMEC http://essigdb.berkeley.edu/cgi/eme_query?table=eme&bnhm_id=EMEC207864&one=T&OK2SHOWPRIVATE=
 
 http://www.indexfungorum.org/names/NamesRecord.asp?RecordID=550012
+ 
+MycoBank 
+http://www.mycobank.org/MycoTaxo.aspx?Link=T&Rec=XXXXXXXXXXXX 
+ 
+http://treebase.org/treebase-web/search/study/summary.html?id=XXXXXXXXXXX
+<ext-link ext-link-type="uri" xlink:href="http://treebase.org/treebase-web/search/study/summary.html?id=$1" xlink:type="simple">$1</ext-link> 
 
+BOLD Process ID 
+http://www.boldsystems.org/index.php/Public_RecordView?processid=ABMIV114-08
+
+New Zealand Fungal & Plant Disease Herbarium (PDD) 
+http://nzfungi2.landcareresearch.co.nz/Default.aspx?SpecimenID=9855617 
+http://scd.landcareresearch.co.nz/specimen/PDD_80771
+
+TreeBank 
+<ext-link ext-link-type="uri" xlink:href="http://treebase.org/treebase-web/search/study/summary.html?id=$1" xlink:type="simple">$1</ext-link> 
+ 
 <locality-coordinates latitude="" longitude="">$1</locality-coordinates>
 
 GenBank:
@@ -44,6 +60,9 @@ GenBank:
 
 \b([A-Z]{1,2}_?\d{5,6}(\.\d+)?)
 <ext-link ext-link-type="gen" xlink:href="$1" xlink:type="simple">$1</ext-link>
+
+<ext-link ext-link-type="uri" xlink:href="http://www.ncbi.nlm.nih.gov/nuccore/JX943529" xlink:type="simple">JX943529</ext-link> 
+
 
 background-color:#ff9900;
 
