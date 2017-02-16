@@ -22,6 +22,9 @@
 * [CrossRef](http://www.crossref.org)
   * [Simple Text Query Form](http://www.crossref.org/SimpleTextQuery/)
 * [WebCite](http://www.webcitation.org/)
+* LaTeX
+  * <http://coolwanglu.github.io/pdf2htmlEX/doc/tb108wang.html>
+  * Convert LaTeX to HTML <http://tex.stackexchange.com/questions/39309/convert-latex-to-html>
 
 ## Geography
 * [UTM coordinates converter](http://www.synnatschke.de/geo-tools/coordinate-converter.php)
@@ -65,7 +68,7 @@
 * [PBDB Data Service: Taxonomic names](https://paleobiodb.org/data1.1/taxa_doc.html)
 * [taxize tutorial](https://ropensci.org/tutorials/taxize_tutorial.html)
 * [DataONE](https://www.dataone.org/)
-* [DNA Bata Bank of Japan (DDBJ)](http://www.ddbj.nig.ac.jp/searches-e.html)
+* [DNA Data Bank of Japan (DDBJ)](http://www.ddbj.nig.ac.jp/searches-e.html)
 * [Darwin Core](http://rs.tdwg.org/dwc/)
   * <http://terms.tdwg.org/wiki/dwc:occurrenceID>
 * [GOMO - Gene Ontology for Motifs](http://web.mit.edu/meme_v4.9.0/doc/gomo.html)
@@ -78,7 +81,7 @@
 * [Import XML in InDesign](https://helpx.adobe.com/indesign/using/importing-xml.html)
 * [InDesign developer documentation](http://www.adobe.com/devnet/indesign/documentation.html)
 
-## Text Minig
+## Text Mining
 * [KH Coder](http://khc.sourceforge.net/en/)
 * [KNIME](http://www.knime.org/)
 * [Natural Language Toolkit](http://www.nltk.org/)
