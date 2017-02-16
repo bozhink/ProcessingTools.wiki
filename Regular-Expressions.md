@@ -28,6 +28,7 @@
 * Match IPNI LSID: `(urn:lsid:ipni.org:[^\s<>]+)`
   * `<ext-link ext-link-type="uri" xlink:href="http://ipni.org/$1">$1</ext-link>`
   * `<a target="_blank" href="http://ipni.org/$1">$1</a>`
+  * Example: <http://ipni.org/urn:lsid:ipni.org:names:820779-1>
 * Match Ohio LSID: `(urn:lsid:biosci.ohio_state.edu:osuc_pubs:\d+)`
   * `<ext-link ext-link-type="uri" xlink:href="http://lsid.tdwg.org/$1" xlink:type="simple">$1</ext-link>`
 * Match GenBank ID: `(?<!href=")\b([A-Z]{1,3}_?\d{5,6}(\.\d+)?)\b(?!</ext-link>)`
@@ -43,5 +44,6 @@
 * Match invalid content in `italic`: `<italic>(\s*\.|[^<>]*[”“&/,;-])|\.\s*</italic>|</italic>\.?\s*<italic>`
 * Match CASENT number: `(CASENT\s*\d+)`
   * `<ext-link ext-link-type="uri" xlink:href="http://data.antweb.org/specimen/$1" xlink:type="simple">$1</ext-link>`
+  * Example: <http://data.antweb.org/specimen/CASENT0103295>
 * Match `p`: `(?<=<p>)(.*?)(?=</p>)`
   * Replace with `styled-content`: `<styled-content style="padding-left:20px; text-indent:-20px; display:block;">$1</styled-content>`
